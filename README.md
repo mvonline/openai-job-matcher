@@ -491,7 +491,3 @@ For issues or questions:
 **⚠️ Disclaimer**: This tool is for personal job search automation. Always review generated content before sending. Use web scraping responsibly and respect websites' terms of service. The quality of results depends on the quality of your CV and the specificity of your conditions.
 
 **🎯 Goal**: Help you find relevant jobs and save time on repetitive tasks, allowing you to focus on customizing applications and preparing for interviews!
-
----
-
-Made with 🤖 AI and ❤️ for job seekers
