@@ -119,14 +119,8 @@ source .venv/bin/activate  # On Windows: .venv\Scripts\activate
 ### Step 3: Install Dependencies
 
 ```bash
-uv pip install crewai crewai-tools
-uv pip install openai
-uv pip install langchain-openai
-uv pip install python-dotenv
-uv pip install pypdf2
-uv pip install playwright
-uv pip install beautifulsoup4
-uv pip install requests
+# Install all dependencies from requirements.txt
+uv pip install -r requirements.txt
 
 # Install Playwright browsers
 playwright install chromium
