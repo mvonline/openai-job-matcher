@@ -1,0 +1,23 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Data files (keep structure, ignore content)
+data/CV.pdf
+data/processed_urls.csv
+
+# Output files
+outputs/cover_letters/*.txt
+
+# IDE
+.vscode/
+.idea/
